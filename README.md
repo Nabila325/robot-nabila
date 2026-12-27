@@ -8,8 +8,6 @@ Pengendali menerima setpoint dan kecepatan aktual, menghitung keluaran PID, lalu
 membatasi keluaran sesuai batas aktuator. Fitur anti-windup mencegah nilai integral
 terus bertambah ketika keluaran sudah mencapai batas maksimum/minimum.
 
-## Struktur
-
 ## 📁 Struktur Repository
 
 ```text
