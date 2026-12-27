@@ -9,6 +9,35 @@ membatasi keluaran sesuai batas aktuator. Fitur anti-windup mencegah nilai integ
 terus bertambah ketika keluaran sudah mencapai batas maksimum/minimum.
 
 ## Struktur
+
+## 📁 Struktur Repository
+
+```text
+robot-nabila/
+├── .github/
+│   └── workflows/
+│
+├── docker/
+│
+├── docs/
+│
+├── firmware/
+│
+├── hardware/
+│
+├── ros2_ws/
+│   └── src/
+│
+├── tests/
+│
+├── .gitattributes
+├── .gitignore
+├── CONTRIBUTING.md
+├── README.md
+└── requirements.txt
+```
+
+
 - `hardware/`: dokumentasi perangkat keras.
 - `firmware/`: contoh placeholder firmware low-level.
 - `ros2_ws/src/robot_description/`: placeholder deskripsi robot.
